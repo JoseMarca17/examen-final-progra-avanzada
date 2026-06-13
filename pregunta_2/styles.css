@@ -1,0 +1,130 @@
+:root {
+    --pizarra: #1e232a;
+    --tiza: #f5f6f7;
+    --dorado: #dfb15b;
+    --borde: #3a414c;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #12161a;
+    color: var(--tiza);
+    display: block; 
+    margin: 0;
+    padding: 40px 20px;
+}
+
+.carta-restaurante {
+    background-color: var(--pizarra);
+    border: 4px double var(--dorado);
+    border-radius: 8px;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+h1 {
+    text-align: center;
+    color: var(--dorado);
+    margin-top: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 1.8rem;
+    border-bottom: 2px dashed var(--borde);
+    padding-bottom: 15px;
+}
+
+.subtitulo-carta {
+    text-align: center; 
+    font-size: 0.85rem; 
+    color: #718096; 
+    margin-top: -10px;
+}
+
+.seccion-menu {
+    margin-top: 20px;
+}
+
+.item-plato {
+    display: block;
+    margin-bottom: 18px;
+    padding: 10px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.item-plato:hover {
+    background-color: #252b34;
+    border-color: var(--borde);
+}
+
+.item-plato input[type="checkbox"] {
+    float: left;
+    margin-top: 4px;
+    margin-right: 15px;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: var(--dorado);
+}
+
+.info-plato {
+    overflow: hidden; 
+}
+
+.nombre-plato {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: var(--tiza);
+}
+
+.precio-plato {
+    float: right;
+    color: var(--dorado);
+    font-weight: bold;
+}
+
+.descripcion-plato {
+    font-size: 0.85rem;
+    color: #a0aec0;
+    margin-top: 6px;
+    font-style: italic;
+    line-height: 1.3;
+}
+
+.btn-enviar {
+    display: block;
+    width: 100%;
+    background-color: transparent;
+    color: var(--dorado);
+    border: 2px solid var(--dorado);
+    padding: 12px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    font-family: inherit;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 25px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.btn-enviar:hover {
+    background-color: var(--dorado);
+    color: var(--pizarra);
+}
+
+.consola-simulada {
+    margin-top: 20px;
+    background-color: #0b0d10;
+    border-left: 3px solid #48bb78;
+    padding: 12px;
+    font-size: 0.8rem;
+    color: #48bb78;
+    display: none;
+    white-space: pre-wrap;
+    border-radius: 0 4px 4px 0;
+}

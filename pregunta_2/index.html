@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Cocina Backend - Menú Paceño</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="carta-restaurante">
+        <h1>La Cocina Backend</h1>
+        <p class="subtitulo-carta">Menú de Endpoints Tradicionales</p>
+
+        <form id="formulario-pedido">
+            <div class="seccion-menu">
+                <label class="item-plato">
+                    <input type="checkbox" name="plato" value="Chairo" data-precio="25" data-id="chairo_01">
+                    <div class="info-plato">
+                        <div class="nombre-plato">
+                            <span>Chairo Paceño</span>
+                            <span class="precio-plato">25 Bs</span>
+                        </div>
+                        <div class="descripcion-plato">Chuño, mote, papa, carne de res/cordero y su buena hierbabuena.</div>
+                    </div>
+                </label>
+
+                <label class="item-plato">
+                    <input type="checkbox" name="plato" value="Plato Paceño" data-precio="35" data-id="paceño_02">
+                    <div class="info-plato">
+                        <div class="nombre-plato">
+                            <span>Plato Paceño</span>
+                            <span class="precio-plato">35 Bs</span>
+                        </div>
+                        <div class="descripcion-plato">Choclo entero, habas, papa, queso frito y su respectiva llajwa.</div>
+                    </div>
+                </label>
+
+                <label class="item-plato">
+                    <input type="checkbox" name="plato" value="Fricasé" data-precio="40" data-id="fricase_03">
+                    <div class="info-plato">
+                        <div class="nombre-plato">
+                            <span>Fricasé de Cerdo</span>
+                            <span class="precio-plato">40 Bs</span>
+                        </div>
+                        <div class="descripcion-plato">Carne de cerdo tierna en caldo de ají amarillo, mote y chuño.</div>
+                    </div>
+                </label>
+
+                <label class="item-plato">
+                    <input type="checkbox" name="plato" value="Anticucho" data-precio="15" data-id="anticucho_04">
+                    <div class="info-plato">
+                        <div class="nombre-plato">
+                            <span>Anticucho</span>
+                            <span class="precio-plato">15 Bs</span>
+                        </div>
+                        <div class="descripcion-plato">Corazón de res a la parrilla con papa idónea y salsa de maní picante.</div>
+                    </div>
+                </label>
+            </div>
+
+            <button type="submit" class="btn-enviar">Enviar Pedido (HTTP POST)</button>
+        </form>
+
+        <div id="consola-web" class="consola-simulada"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
